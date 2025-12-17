@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+### Here is a collection of my past and current projects!
+### I am currently a senior at the University of Iowa studying Business Analytics and Information Systems (BAIS)
 <!--
 **ethansiegel3/ethansiegel3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
